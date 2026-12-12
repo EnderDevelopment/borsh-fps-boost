@@ -1,0 +1,11 @@
+monitor:
+  enabled: true
+  interval-seconds: 5
+  log-samples: false
+optimization:
+  max-chunks-per-tick: 4
+  unload-empty-chunks: false
+  particle-mode: reduced
+  animation-mode: balanced
+pvp:
+  combat-test-duration-seconds: 30

@@ -1,0 +1,16 @@
+name: FpsOptimizer
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+author: EnderDevelopment
+description: Server-side performance monitoring, chunk warming, and PvP diagnostics for Minecraft 1.21.11.
+commands:
+  fpsopt:
+    description: Manage performance optimization and diagnostics.
+    usage: /fpsopt <status|optimize|preload|test|particles>
+    aliases: [fpsoptimizer]
+    permission: fpsopt.admin
+permissions:
+  fpsopt.admin:
+    description: Allows access to FPS Optimizer administration commands.
+    default: op
